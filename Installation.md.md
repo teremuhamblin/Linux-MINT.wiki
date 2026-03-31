@@ -1,3 +1,5 @@
+📄 Page 1 — Installation.md (Préparation)
+
 # Installation de Linux Mint — Préparation
 
 Cette page décrit toutes les étapes nécessaires avant l’installation de Linux Mint : choix de l’édition, téléchargement de l’ISO, vérification d’intégrité et préparation du matériel.
